@@ -13,3 +13,4 @@
 
 * gcc 4.8, 7.3
 * intel 19.0
+* cmake
