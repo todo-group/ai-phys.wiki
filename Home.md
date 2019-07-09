@@ -1,16 +1,22 @@
-# 知の物理学研究センターワークステーション(ai.phys)マニュアル
+# ai.phys manual [知の物理学研究センターワークステーションマニュアル]
 
-## ホスト名
+## Hostname ホスト名
 
-* ai.phys.s.u-tokyo.ac.jp (ログインサーバ)
-  * 東大内からSSH可 (公開鍵認証のみ)
-* ai-c01 (CPUサーバ)
-* ai-g01 (GPGPUサーバ)
-* ai-g02 (GPGPUサーバ)
-* ai-g03 (GPGPUサーバ)
+* ai.phys.s.u-tokyo.ac.jp (login server ログインサーバ)
+  * only accepts SSH from inside UTokyo / 東大内からのみSSH可
+  * only accepts public key authentication / 公開鍵認証のみ
+* ai-c01 (CPU server)
+* ai-g01 (GPGPU server)
+* ai-g02 (GPGPU server)
+* ai-g03 (GPGPU server)
 
-## コンパイラ、ライブラリ、他
+## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
-* gcc 4.8, 7.3
-* intel 19.0
+* gcc 7.3 (gcc, g++, gfortran)
+* intel 19.0 (icc, icpc, ifort)
 * cmake
+* python2, python3 including numpy, scipy, matplotlib, etc
+* boost, eigen3, fftw, hdf5, etc
+* alps, lammps, etc
+
+## 
