@@ -19,4 +19,6 @@
 * boost, eigen3, fftw, hdf5, etc
 * alps, lammps, etc
 
-## 
+## Batch system / バッチシステム
+
+* https://slurm.schedmd.com/quickstart.html
