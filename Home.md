@@ -7,13 +7,17 @@
   * only accepts public key authentication / 公開鍵認証のみ
 * ai-c01 (CPU server)
 * ai-g01 (GPGPU server)
+  * NVIDIA Titan V x 2
 * ai-g02 (GPGPU server)
+  * NVIDIA Titan V x 2
 * ai-g03 (GPGPU server)
+  * NVIDIA Titan V x 2
 
 ## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
 * gcc 7.3 (gcc, g++, gfortran)
 * intel 19.0 (icc, icpc, ifort)
+* cuda 10.0
 * cmake
 * python2, python3 including numpy, scipy, matplotlib, etc
 * boost, eigen3, fftw, hdf5, etc
