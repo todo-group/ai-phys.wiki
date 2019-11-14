@@ -26,3 +26,7 @@
 ## Batch system / バッチシステム
 
 * https://slurm.schedmd.com/quickstart.html
+* List of partitions
+  * PartitionName=debug Nodes=ai,ai-c01,ai-g[01-03] Default=YES MaxTime=1:00:00
+  * PartitionName=batch Nodes=ai-c01,ai-g[01-03] Default=NO MaxTime=24:00:00
+  * PartitionName=gpu Nodes=ai-g[01-03] Default=NO MaxTime=24:00:00
