@@ -30,3 +30,23 @@
   * PartitionName=debug Nodes=ai,ai-c01,ai-g[01-03] Default=YES MaxTime=1:00:00
   * PartitionName=batch Nodes=ai-c01,ai-g[01-03] Default=NO MaxTime=24:00:00
   * PartitionName=gpu Nodes=ai-g[01-03] Default=NO MaxTime=24:00:00
+* 簡単な使い方
+  * ```sinfo```: パーティション(バッチキュー)の一覧と状態の取得
+    ```
+    $ sinfo 
+    PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
+    debug*       up    1:00:00      5   idle ai,ai-c01,ai-g[01-03]
+    batch        up 1-00:00:00      4   idle ai-c01,ai-g[01-03]
+    gpu          up 1-00:00:00      3   idle ai-g[01-03]
+    ```
+
+    もっと詳しく…
+    ```
+    $ sinfo -N -l
+    NODELIST   NODES PARTITION       STATE CPUS    S:C:T MEMORY TMP_DISK WEIGHT AVAIL_FE REASON              
+    ai             1    debug*        idle   24   2:12:1  95285        0      1   (null) none                
+    ai-c01         1     batch        idle   24   2:12:1  95285        0      1   (null) none                
+    ai-c01         1    debug*        idle   24   2:12:1  95285        0      1   (null) none                
+    ai-g01         1       gpu        idle   24   2:12:1  95285        0      1   (null) none                
+    ...
+    ```
