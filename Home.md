@@ -1,5 +1,10 @@
 # ai.phys manual [知の物理学研究センターワークステーションマニュアル]
 
+## 情報共有Slackワークスペース
+
+* 次のリンクからメールアドレスとパスワードを設定して、Slackワークスペースに参加できます https://join.slack.com/t/ai-phys/shared_invite/enQtODQyNzYzMjQ2MjE1LWRhYjk3MTZhNTJmMmVkMTk5MDU1NDc1ZmM4MjFhMGE1NmVkYmM1YzUyZjA2NGNmZGI3MThmNGYyNjNkMmRhYmI
+* 登録には @g.ecc.u-tokyo.ac.jp ドメインのメールアドレスが必要です
+
 ## Hostname ホスト名
 
 * ai.phys.s.u-tokyo.ac.jp (login server ログインサーバ)
