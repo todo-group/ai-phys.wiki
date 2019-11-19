@@ -17,9 +17,11 @@
 
 * gcc 7.3 (gcc, g++, gfortran)
 * intel 19.0 (icc, icpc, ifort)
+* openmpi 3.1 (mpicc, mpicxx, mpif90)
+  * デフォルトでは mpi* は intel compiler を呼び出します。gcc を使いたい場合は ```source /home/materiapps-gcc/env.sh``` を実行してください
 * cuda 10.0
-* cmake
-* python2, python3 including numpy, scipy, matplotlib, etc
+* cmake 3.15
+* python 2.7, python3.6 including numpy, scipy, matplotlib, etc
 * boost, eigen3, fftw, hdf5, etc
 * alps, lammps, etc
 
