@@ -11,20 +11,19 @@
   * only accepts SSH from inside UTokyo / 東大内からのみSSH可
   * only accepts public key authentication / 公開鍵認証のみ
 * ai-c01 (CPU server)
-* ai-g01 (GPGPU server)
+* ai-c11, ai-c12, ai-c13, ai-c14, ai-c15, ai-c16 (CPU server)
+* ai-g01, ai-g02, ai-g03 (GPGPU server)
   * NVIDIA Titan V x 2
-* ai-g02 (GPGPU server)
-  * NVIDIA Titan V x 2
-* ai-g03 (GPGPU server)
-  * NVIDIA Titan V x 2
+* ai-g11, ai-g12 (GPGPU server)
+  * NVIDIA A100 x 1
 
 ## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
 * gcc 7.3 (gcc, g++, gfortran)
-* intel 19.0 (icc, icpc, ifort)
+* intel 19.1 (icc, icpc, ifort)
 * openmpi 3.1 (mpicc, mpicxx, mpif90)
   * デフォルトでは mpi* は intel compiler を呼び出します。gcc を使いたい場合は ```source /home/materiapps-gcc/env.sh``` を実行してください
-* cuda 10.0
+* cuda 11.2
 * cmake 3.15
 * python 2.7, python3.6 including numpy, scipy, matplotlib, etc
 * boost, eigen3, fftw, hdf5, etc
