@@ -8,21 +8,31 @@
 ## Hostname ホスト名
 
 * ai.phys.s.u-tokyo.ac.jp (login server ログインサーバ)
+  * Intel Xeon Gold 5118 2.3GHz, 12core x 2, 96GB
   * only accepts SSH from inside UTokyo / 東大内からのみSSH可
   * only accepts public key authentication / 公開鍵認証のみ
 * ai-c01 (CPU server)
+  * Intel Xeon Gold 5118 2.3GHz, 12core x 2, 96GB
 * ai-c11, ai-c12, ai-c13, ai-c14, ai-c15, ai-c16 (CPU server)
+  * Intel Xeon Gold 5218 2.3GHz, 16core x 2, 96GB
 * ai-g01, ai-g02, ai-g03 (GPGPU server)
+  * Intel Xeon Gold 5118 2.3GHz, 12core x 2, 96GB
   * NVIDIA Titan V x 2
 * ai-g11, ai-g12 (GPGPU server)
+  * AMD EPYC 7502P
   * NVIDIA A100 x 1
 
 ## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
-* gcc 7.3 (gcc, g++, gfortran)
-* intel 19.1 (icc, icpc, ifort)
+* gnu compiler 8.3 (gcc, g++, gfortran)
+* intel compiler 19.1 (icc, icpc, ifort)
+* amd compiler (aocc) 2.3 (clang, clang++, flang)
+  * amd compiler を使いたい場合は ```source /home/amd/amdvars.sh``` を実行してください
 * openmpi 3.1 (mpicc, mpicxx, mpif90)
-  * デフォルトでは mpi* は intel compiler を呼び出します。gcc を使いたい場合は ```source /home/materiapps-gcc/env.sh``` を実行してください
+  * デフォルトでは mpi* は intel compiler を呼び出します
+  * gnu compiler を使いたい場合は ```source /home/materiapps-gcc/env.sh``` を実行してください
+  * amd compiler を使いたい場合は ```source /home/materiapps-amd/env.sh``` を実行してください
+* OpenBLAS, MKL, AOCL
 * cuda 11.2
 * cmake 3.15
 * python 2.7, python3.6 including numpy, scipy, matplotlib, etc
