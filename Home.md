@@ -33,6 +33,7 @@
   * gnu compiler を使いたい場合は ```source /home/materiapps-gcc/env.sh``` を実行してください
   * amd compiler を使いたい場合は ```source /home/materiapps-amd/env.sh``` を実行してください
 * OpenBLAS, MKL, AOCL
+  * AOCL を使いたい場合は ```source /home/amd/amdvars.sh``` を実行してください
 * cuda 11.2
 * cmake 3.15
 * python 2.7, python3.6 including numpy, scipy, matplotlib, etc
