@@ -21,6 +21,7 @@
 * ai-g11, ai-g12 (GPGPU server)
   * AMD EPYC 7502P
   * NVIDIA A100 x 1
+* [IPアドレス・MACアドレス一覧](Hosts)
 
 ## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
