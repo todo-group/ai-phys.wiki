@@ -26,7 +26,7 @@
 ## Compilers, Libraries, etc / コンパイラ、ライブラリ、他
 
 * gnu compiler 8.3 (gcc, g++, gfortran)
-* intel compiler 19.1 (icc, icpc, ifort)
+* intel compiler 2021.1 (icc, icpc, ifort)
 * amd compiler (aocc) 2.3 (clang, clang++, flang)
   * amd compiler を使いたい場合は ```source /home/amd/amdvars.sh``` を実行してください
 * openmpi 3.1 (mpicc, mpicxx, mpif90)
@@ -35,8 +35,8 @@
   * amd compiler を使いたい場合は ```source /home/materiapps-amd/env.sh``` を実行してください
 * OpenBLAS, MKL, AOCL
   * AOCL を使いたい場合は ```source /home/amd/amdvars.sh``` を実行してください
-* cuda 11.2
-* cutensor 1.3.1.3
+* cuda 11.4
+* cutensor 1.3
   * 環境変数 `CUTENSOR_ROOT` が設定済み。使用例: `nvcc -I${CUTENSOR_ROOT}/include xxx.cu -L${CUTENSOR_ROOT}/lib -lcutensor`
 * cmake 3.15
 * python 2.7, python3.6 including numpy, scipy, matplotlib, etc
